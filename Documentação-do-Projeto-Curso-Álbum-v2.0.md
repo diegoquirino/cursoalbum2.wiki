@@ -1,14 +1,20 @@
-# Documentação do Projeto Curso Álbum v2.0
+# Lista de Cenários (_behaviours_)
 
-## Lista de Casos de Uso
+* BHV001 - Autenticação do Usuário
+* BHV002 - Registro de Usuário
+* BHV003 - Editar Configurações do Usuário
+* BHV004 - Manter Álbuns
+* BHV005 - Manter Fotos 
 
-* UC001 - Autenticação do Usuário
-* UC002 - Registro de Usuário
-* UC003 - Editar Configurações do Usuário
-* UC004 - Manter Álbuns
-* UC005 - Manter Fotos 
+## Regras de Negócio
 
-## Lista de Especificações de Tela/Layout
+* Não existem regras de negócio cadastradas neste momento
+
+## Mensagens
+
+* Não existem mensagens cadastradas neste momento
+
+# Lista de Especificações de Tela/Layout
 
 * TL000 - Definições do Layout Geral da Aplicação
 * TL001 - Telas de Autenticação do Usuário
