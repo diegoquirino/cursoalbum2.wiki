@@ -32,8 +32,23 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 
 ## Cenário 003: O usuário informou uma senha inválida
 
+<pre>
+<b>Dado     </b>que desejo realizar a autenticação no sistema
+<b>Quando   </b>informo um e-mail válido (<a href="../wiki/RN001">RN001</a>)
+<b>E        </b>informo uma senha inválida (<a href="../wiki/RN002">RN002</a>)
+<b>E        </b>pressiono o botão para entrar na aplicação
+<b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG002</a> é exibida
+</pre>
+
 ## Cenário 004: O usuário não informou dados nos campos do formulário
 
+<pre>
+<b>Dado     </b>que desejo realizar a autenticação no sistema
+<b>Quando   </b>informo um e-mail válido (<a href="../wiki/RN001">RN001</a>)
+<b>E        </b>informo uma senha inválida (<a href="../wiki/RN002">RN002</a>)
+<b>E        </b>pressiono o botão para entrar na aplicação
+<b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG002</a> é exibida
+</pre>
 ## Cenário 005: O usuário informou um e-mail inválido
 
 [<< Página Inicial](../wiki)
