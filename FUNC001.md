@@ -17,7 +17,7 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>Quando   </b>informo um e-mail e uma senha válidos
 <b>E        </b>pressiono o botão de entrar na aplicação
 <b>Então    </b>sou redirecionado para a <a href="">FUNC004</a>
-<b>E        </b>a mensagem de sucesso <a href="../../wiki/Mensagens-da-Aplicação">MSG001</a> é exibida
+<b>E        </b>a mensagem de sucesso <a href="../wiki/Mensagens-da-Aplicação">MSG001</a> é exibida
 </pre>
 
 ## Cenário 002: O usuário não está registrado no sistema
