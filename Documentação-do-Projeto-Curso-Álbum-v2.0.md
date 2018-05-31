@@ -1,10 +1,10 @@
-# Lista de Cenários (_behaviours_)
+# Lista de Funcionalidades
 
-* BHV001 - Autenticação do Usuário
-* BHV002 - Registro de Usuário
-* BHV003 - Editar Configurações do Usuário
-* BHV004 - Manter Álbuns
-* BHV005 - Manter Fotos 
+* FUNC001 - Autenticação do Usuário
+* FUNC002 - Registro de Usuário
+* FUNC003 - Editar Configurações do Usuário
+* FUNC004 - Manter Álbuns
+* FUNC005 - Manter Fotos 
 
 ## Regras de Negócio
 
