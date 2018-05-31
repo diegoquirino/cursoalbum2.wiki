@@ -14,7 +14,7 @@
 
 ### Mensagens
 
-* Não existem mensagens cadastradas neste momento
+* MSG001: Usuário autenticado com sucesso!
 
 ## Lista de Especificações de Tela/Layout
 
