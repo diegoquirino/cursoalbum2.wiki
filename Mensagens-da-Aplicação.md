@@ -1,3 +1,3 @@
-| Código | Conteúdo |
-| ------ |:-------- |
-| MSG001 | Usuário autenticado com sucesso! |
+| Código     | Conteúdo |
+| ---------- |:-------- |
+| **MSG001** | Usuário autenticado com sucesso! |
