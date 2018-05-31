@@ -2,4 +2,4 @@
 | ---------- |:-------- |
 | **MSG001** | Usuário autenticado com sucesso! |
 
-[<< Voltar](../wiki)
+[<< Página Inicial](../wiki)
