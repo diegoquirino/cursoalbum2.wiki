@@ -14,7 +14,7 @@
 
 ### Mensagens
 
-* MSG001: Usuário autenticado com sucesso!
+* [Acesse aqui todas as mensagens utilizadas pela aplicação](./Mensagens-da-Aplica%C3%A7%C3%A3o)
 
 ## Lista de Especificações de Tela/Layout
 
