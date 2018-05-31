@@ -10,7 +10,7 @@
 
 Nesta seção serão detalhados os comportamentos, em forma de cenários elencados para a funcionalidade.
 
-## Cenário 001: Autenticação do Usuário com Sucesso
+## Cenário 001: Autenticação do usuário com sucesso
 
 <pre>
 <b>Dado     </b>que desejo realizar a autenticação no sistema
@@ -35,7 +35,7 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <pre>
 <b>Dado     </b>que desejo realizar a autenticação no sistema
 <b>Quando   </b>informo um e-mail válido (<a href="../wiki/RN001">RN001</a>)
-<b>E        </b>informo uma senha inválida (<a href="../wiki/RN002">RN002</a>)
+<b>E        </b>informo uma senha válida, porém não corresponde à senha do usuário (<a href="../wiki/RN002">RN002</a>)
 <b>E        </b>pressiono o botão para entrar na aplicação
 <b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG002</a> é exibida
 </pre>
@@ -44,11 +44,18 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 
 <pre>
 <b>Dado     </b>que desejo realizar a autenticação no sistema
-<b>Quando   </b>informo um e-mail válido (<a href="../wiki/RN001">RN001</a>)
-<b>E        </b>informo uma senha inválida (<a href="../wiki/RN002">RN002</a>)
+<b>Quando   </b>não informo e-mail e/ou senha (ou insiro apenas espaços em branco nos respectivos campos)
+<b>E        </b>pressiono o botão para entrar na aplicação
+<b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG003</a> é exibida
+</pre>
+
+## Cenário 005: O usuário informou e-mail e/ou senha inválido
+
+<pre>
+<b>Dado     </b>que desejo realizar a autenticação no sistema
+<b>Quando   </b>informo o email inválido e/ou a senha inválida (<a href="../wiki/RN001">RN001</a>, <a href="../wiki/RN002">RN002</a>)
 <b>E        </b>pressiono o botão para entrar na aplicação
 <b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG002</a> é exibida
 </pre>
-## Cenário 005: O usuário informou um e-mail inválido
 
 [<< Página Inicial](../wiki)
