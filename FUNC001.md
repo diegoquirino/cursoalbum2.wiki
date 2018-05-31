@@ -30,7 +30,7 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG002</a> é exibida
 </pre>
 
-## Cenário 003: O usuário informou uma senha inválida
+## Cenário 003: O usuário informou uma senha que não corresponde a do usuário
 
 <pre>
 <b>Dado     </b>que desejo realizar a autenticação no sistema
