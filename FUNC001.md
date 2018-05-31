@@ -10,7 +10,7 @@
 
 Nesta seção serão detalhados os comportamentos, em forma de cenários elencados para a funcionalidade.
 
-## Cenário 001: Autenticação do usuário com sucesso
+## Cenário 1: Autenticação do usuário com sucesso
 
 <pre>
 <b>Dado     </b>que desejo realizar a autenticação no sistema
@@ -20,7 +20,7 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>E        </b>a mensagem de sucesso <a href="../wiki/Mensagens-da-Aplicação">MSG001</a> é exibida
 </pre>
 
-## Cenário 002: O usuário não está registrado no sistema
+## Cenário 2: O usuário não está registrado no sistema
 
 <pre>
 <b>Dado     </b>que desejo realizar a autenticação no sistema
@@ -30,7 +30,7 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG002</a> é exibida
 </pre>
 
-## Cenário 003: O usuário informou uma senha que não corresponde a do usuário
+## Cenário 3: O usuário informou uma senha que não corresponde a do usuário
 
 <pre>
 <b>Dado     </b>que desejo realizar a autenticação no sistema
@@ -40,7 +40,7 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG002</a> é exibida
 </pre>
 
-## Cenário 004: O usuário não informou dados nos campos do formulário
+## Cenário 4: O usuário não informou dados nos campos do formulário
 
 <pre>
 <b>Dado     </b>que desejo realizar a autenticação no sistema
@@ -49,7 +49,7 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG003</a> é exibida
 </pre>
 
-## Cenário 005: O usuário informou e-mail e/ou senha inválido
+## Cenário 5: O usuário informou e-mail e/ou senha inválido
 
 <pre>
 <b>Dado     </b>que desejo realizar a autenticação no sistema
