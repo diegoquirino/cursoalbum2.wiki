@@ -2,7 +2,7 @@
 
 ## Lista de Funcionalidades
 
-* [FUNC001 - Autenticação do Usuário](./FUNC001:-Autentica%C3%A7%C3%A3o-do-Usu%C3%A1rio)
+* [FUNC001 - Autenticação do Usuário](./FUNC001)
 * FUNC002 - Registro de Usuário
 * FUNC003 - Editar Configurações do Usuário
 * FUNC004 - Manter Álbuns
