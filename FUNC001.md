@@ -28,4 +28,4 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 
 ## Cenário 005: O usuário informou um e-mail inválido
 
-[<< Voltar](../wiki)
+[<< Página Inicial](../wiki)
