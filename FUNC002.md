@@ -48,4 +48,13 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG002</a> é exibida
 </pre>
 
+## Cenário 1: O usuário desiste de registrar um novo usuário
+
+<pre>
+<b>Dado     </b>que quero registrar um novo usuário
+<b>Quando   </b>informo um nome, um e-mail e uma senha/repetir senha válidos (<a href="../wiki/RN003">RN003</a>, <a href="../wiki/RN001">RN001</a> e <a href="../wiki/RN002">RN002</a>)
+<b>E        </b>pressiono a opção cancelar
+<b>Então    </b>sou redirecionado para a <a href="../wiki/FUNC001">FUNC001</a>, sem mensagem na tela
+</pre>
+
 [<< Página Inicial](../wiki)
