@@ -27,7 +27,7 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>Quando   </b>informo um nome, um e-mail e uma senha válidos (<a href="../wiki/RN003">RN003</a>, <a href="../wiki/RN001">RN001</a> e <a href="../wiki/RN002">RN002</a>)
 <b>E        </b>informo, em repetir a senha, uma senha válida diferente da anterior (<a href="../wiki/RN002">RN002</a>)
 <b>E        </b>pressiono a opção para criar um novo usuário
-<b>E        </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG005</a> é exibida
+<b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG005</a> é exibida
 </pre>
 
 ## Cenário 3: O usuário não informou dados nos campos do formulário
