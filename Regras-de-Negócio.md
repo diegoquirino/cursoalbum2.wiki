@@ -5,5 +5,6 @@
 | [**RN003**](./RN003) | [Quantidade mínima de caracteres em campos de texto](./RN003) |
 | [**RN004**](./RN004) | [CPF válido](./RN004) |
 | [**RN005**](./RN005) | [Campo de data válido](./RN005) |
+| [**RN006**](./RN006) | [Número de Telefone válido](./RN006) |
 
 [<< Página Inicial](../wiki)
