@@ -34,7 +34,7 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 
 <pre>
 <b>Dado     </b>que quero registrar um novo usuário
-<b>Quando   </b>não informo nome, e-mail e/ou senha válidos (ou insiro apenas espaços em branco nos respectivos campos)
+<b>Quando   </b>não informo nome, e-mail e/ou senha (ou insiro apenas espaços em branco nos respectivos campos)
 <b>E        </b>pressiono a opção para criar um novo usuário
 <b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG003</a> é exibida
 </pre>
