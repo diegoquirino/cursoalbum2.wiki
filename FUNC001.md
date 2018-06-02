@@ -14,7 +14,7 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 
 <pre>
 <b>Dado     </b>que desejo realizar a autenticação no sistema
-<b>Quando   </b>informo um e-mail e uma senha válidos (<a href="../wiki/RN001">RN001</a>, <a href="../wiki/RN002">RN002</a>)
+<b>Quando   </b>informo um e-mail e uma senha válidos (<a href="../wiki/RN001">RN001</a> e <a href="../wiki/RN002">RN002</a>)
 <b>E        </b>pressiono o botão para entrar na aplicação
 <b>Então    </b>sou redirecionado para a <a href="../wiki/FUNC004">FUNC004</a>
 <b>E        </b>a mensagem de sucesso <a href="../wiki/Mensagens-da-Aplicação">MSG001</a> é exibida
