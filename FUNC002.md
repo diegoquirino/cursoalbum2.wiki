@@ -48,7 +48,7 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG002</a> é exibida
 </pre>
 
-## Cenário 1: O usuário desiste de registrar um novo usuário
+## Cenário 5: O usuário desiste de registrar um novo usuário
 
 <pre>
 <b>Dado     </b>que quero registrar um novo usuário
