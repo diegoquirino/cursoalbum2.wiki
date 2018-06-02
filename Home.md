@@ -10,11 +10,11 @@
 
 ### Regras de Negócio
 
-* [Acesse aqui todas as REGRAS de negócio utilizadas pela aplicação](./Regras-de-Neg%C3%B3cio)
+* [Acesse aqui](./Regras-de-Neg%C3%B3cio) todas as REGRAS de negócio utilizadas pela aplicação.
 
 ### Mensagens
 
-* [Acesse aqui todas as MENSAGENS utilizadas pela aplicação](./Mensagens-da-Aplica%C3%A7%C3%A3o)
+* [Acesse aqui](./Mensagens-da-Aplica%C3%A7%C3%A3o) todas as MENSAGENS utilizadas pela aplicação.
 
 ## Lista de Especificações de Tela/Layout
 
