@@ -3,5 +3,6 @@
 | [**RN001**](./RN001) | [E-mail válido](./RN001) |
 | [**RN002**](./RN002) | [Senha válida](./RN002) |
 | [**RN003**](./RN003) | [Quantidade mínima de caracteres em campos de texto](./RN003) |
+| [**RN004**](./RN004) | [CPF válido](./RN004) |
 
 [<< Página Inicial](../wiki)
