@@ -5,6 +5,9 @@
 | **MSG003** | O campo <nome_do_campo> é obrigatório...  |
 | **MSG004** | Um novo usuário foi registrado com sucesso! |
 | **MSG005** | Os campos 'senha' e 'repetir senha' devem ser iguais! |
+| **MSG006** | AVISO DE EXCLUSÃO DA CONTA |
+| **MSG007** | Ao "Excluir a conta" todos os seus dados serão apagados e a conta totalmente desabilitada. Só selecione esta opção se estiver certo que não a deseje mais e que já faz o 'backup' de todo os seus álbuns. |
+| **MSG008** | Tem certeza que deseja continuar? |
 
 
 [<< Página Inicial](../wiki)
