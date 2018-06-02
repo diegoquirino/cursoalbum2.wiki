@@ -6,5 +6,6 @@
 | [**RN004**](./RN004) | [CPF válido](./RN004) |
 | [**RN005**](./RN005) | [Campo de data válido](./RN005) |
 | [**RN006**](./RN006) | [Número de Telefone válido](./RN006) |
+| [**RN007**](./RN007) | [Número de Telefone válido](./RN007) |
 
 [<< Página Inicial](../wiki)
