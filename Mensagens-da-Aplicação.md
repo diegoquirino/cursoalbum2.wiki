@@ -9,6 +9,8 @@
 | **MSG007** | Ao "Excluir a conta" todos os seus dados serão apagados e a conta totalmente desabilitada. Só selecione esta opção se estiver certo que não a deseje mais e que já faz o 'backup' de todo os seus álbuns. |
 | **MSG008** | Tem certeza que deseja continuar? |
 | **MSG009** | AVISO DE EXCLUSÃO DE ÁLBUM |
-| **MSG010** | Ao apagar um álbum, será impossível restaurar as fotos contidas dentro dele.
+| **MSG010** | Ao apagar um álbum, será impossível restaurar as fotos contidas dentro dele. |
+| **MSG011** | AVISO DE EXCLUSÃO DE FOTO |
+| **MSG012** | Ao apagar uma foto, será impossível restaurá-la. |
 
 [<< Página Inicial](../wiki)
