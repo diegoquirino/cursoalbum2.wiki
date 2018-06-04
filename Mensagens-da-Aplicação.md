@@ -12,5 +12,6 @@
 | **MSG010** | Ao apagar um álbum, será impossível restaurar as fotos contidas dentro dele. |
 | **MSG011** | AVISO DE EXCLUSÃO DE FOTO |
 | **MSG012** | Ao apagar uma foto, será impossível restaurá-la. |
+| **MSG013** | Configurações do usuário alteradas com sucesso! |
 
 [<< Página Inicial](../wiki)
