@@ -14,5 +14,6 @@
 | **MSG012** | Ao apagar uma foto, será impossível restaurá-la. |
 | **MSG013** | Configurações do usuário alteradas com sucesso! |
 | **MSG014** | Senha Atual inválida! |
+| **MSG015** | O campo <nome_do_campo> está preenchido de forma incorreta... |
 
 [<< Página Inicial](../wiki)
