@@ -52,7 +52,7 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG003</a> é exibida
 </pre>
 
-## Cenário 4: O usuário informou a senha atual incorretamente
+## Cenário 5: O usuário informou a senha atual incorretamente
 
 <pre>
 <b>Dado     </b>que desejo modificar as configurações do meu usuário
@@ -62,7 +62,7 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG014</a> é exibida
 </pre>
 
-## Cenário 5: O usuário informou dados inválidos nos campos do formulário
+## Cenário 6: O usuário informou dados inválidos nos campos do formulário
 
 <pre>
 <b>Dado     </b>que desejo modificar as configurações do meu usuário
