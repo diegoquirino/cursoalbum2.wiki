@@ -16,7 +16,7 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <pre>
 <b>Dado     </b>que desejo modificar as configurações do meu usuário
 <b>Quando   </b>preencho o nome com dados válidos (<a href="../wiki/RN003">RN003</a>)
-<b>E        </b>desejo alterar a senha (<a href="../wiki/RN002">RN002</a>)
+<b>E        </b>desejo alterar a senha, utilizando dados válidos (<a href="../wiki/RN002">RN002</a>)
 <b>E        </b>preencho os dados de documentação e contato com dados válidos (<a href="../wiki/RN004">RN004</a>, <a href="../wiki/RN005">RN005</a>, <a href="../wiki/RN006">RN006</a>)
 <b>E        </b>pressiono a opção para editar as configurações do usuário
 <b>Então    </b>sou redirecionado para a <a href="../wiki/FUNC004">FUNC004</a>
@@ -56,10 +56,19 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 
 <pre>
 <b>Dado     </b>que desejo modificar as configurações do meu usuário
-<b>Quando   </b>informo a senha atual válida, porém não é a senha do meu usuário atual (<a href="../wiki/RN002">RN002</a>)
+<b>Quando   </b>informo a senha atual válida, porém não é a senha do usuário atual (<a href="../wiki/RN002">RN002</a>)
 <b>E        </b>preencho a nova senha e a confirmação de nova senha com senhas válidas e iguais (<a href="../wiki/RN002">RN002</a>)
 <b>E        </b>pressiono a opção para editar as configurações do usuário
 <b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG014</a> é exibida
+</pre>
+
+## Cenário 5: O usuário informou dados inválidos nos campos do formulário
+
+<pre>
+<b>Dado     </b>que desejo modificar as configurações do meu usuário
+<b>Quando   </b>onde possível, informo dados inválidos nos campos do formulário (<a href="../wiki/RN003">RN003</a>, <a href="../wiki/RN004">RN004</a>, <a href="../wiki/RN005">RN005</a>, <a href="../wiki/RN006">RN006</a>) - ou seja, em desacordo com a respectiva máscara
+<b>E        </b>pressiono a opção para editar as configurações do usuário
+<b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG015</a> é exibida
 </pre>
 
 [<< Página Inicial](../wiki)
