@@ -13,5 +13,6 @@
 | **MSG011** | AVISO DE EXCLUSÃO DE FOTO |
 | **MSG012** | Ao apagar uma foto, será impossível restaurá-la. |
 | **MSG013** | Configurações do usuário alteradas com sucesso! |
+| **MSG014** | Senha Atual inválida! |
 
 [<< Página Inicial](../wiki)
