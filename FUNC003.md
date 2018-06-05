@@ -89,7 +89,7 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>Quando   </b>pressiono a opção para excluir a conta
 <b>E        </b>uma janela de confirmação de operação é exibida (<a href="../wiki/TL003">Item 8, TL003</a>)
 <b>E        </b>pressiono a opção para cancelar (ou fecho a janela modal)
-<b>Então    </b>sou redirecionado para a <a href="../wiki/FUNC003">FUNC003</a>
+<b>Então    </b>volto para a tela principal da <a href="../wiki/FUNC003">FUNC003</a>
 <b>E        </b>o usuário não foi excluído.
 </pre>
 
