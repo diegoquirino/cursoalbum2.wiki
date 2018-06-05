@@ -7,5 +7,6 @@
 | [**RN005**](./RN005) | [Campo de data válido](./RN005) |
 | [**RN006**](./RN006) | [Número de Telefone válido](./RN006) |
 | [**RN007**](./RN007) | [Tipo de eventos disponíveis](./RN007) |
+| [**RN008**](./RN008) | [Tipo de arquivos de imagem permitidos](./RN008) |
 
 [<< Página Inicial](../wiki)
