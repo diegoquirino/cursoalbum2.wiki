@@ -71,4 +71,38 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG015</a> é exibida
 </pre>
 
+## Cenário 7: O usuário decide excluir a sua conta
+
+<pre>
+<b>Dado     </b>que desejo modificar as configurações do meu usuário
+<b>Quando   </b>pressiono a opção para excluir a conta
+<b>E        </b>uma janela de confirmação de operação é exibida (<a href="../wiki/TL003">Item 8, TL003</a>)
+<b>E        </b>pressiono a opção para confimar
+<b>Então    </b>sou redirecionado para a <a href="../wiki/FUNC001">FUNC001</a>
+<b>E        </b>a mensagem de sucesso <a href="../wiki/Mensagens-da-Aplicação">MSG017</a> é exibida
+</pre>
+
+## Cenário 8: O usuário desiste de excluir a sua conta
+
+<pre>
+<b>Dado     </b>que desejo modificar as configurações do meu usuário
+<b>Quando   </b>pressiono a opção para excluir a conta
+<b>E        </b>uma janela de confirmação de operação é exibida (<a href="../wiki/TL003">Item 8, TL003</a>)
+<b>E        </b>pressiono a opção para cancelar (ou fecho a janela modal)
+<b>Então    </b>sou redirecionado para a <a href="../wiki/FUNC003">FUNC003</a>
+<b>E        </b>o usuário não foi excluído.
+</pre>
+
+## Cenário 9: O usuário desiste de modificar as configurações do seu usuário
+
+<pre>
+<b>Dado     </b>que desejo modificar as configurações do meu usuário
+<b>Quando   </b>altero o nome com dados válidos (<a href="../wiki/RN003">RN003</a>)
+<b>E        </b>desejo alterar a senha, utilizando dados válidos (<a href="../wiki/RN002">RN002</a>)
+<b>E        </b>altero os dados de documentação e contato com dados válidos (<a href="../wiki/RN004">RN004</a>, <a href="../wiki/RN005">RN005</a>, <a href="../wiki/RN006">RN006</a>)
+<b>E        </b>pressiono a opção para cancelar
+<b>Então    </b>sou redirecionado para a <a href="../wiki/FUNC004">FUNC004</a>
+<b>E        </b>nenhum dado do usuário foi alterado
+</pre>
+
 [<< Página Inicial](../wiki)
