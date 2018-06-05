@@ -5,7 +5,7 @@
 # Perfis com acesso à funcionalidade
 
 * Administrador
-* O próprio Usuário
+* Usuário
 
 # Cenários
 
