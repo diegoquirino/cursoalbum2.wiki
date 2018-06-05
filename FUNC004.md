@@ -73,14 +73,15 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>E        </b>a mensagem de sucesso <a href="../wiki/Mensagens-da-Aplicação">MSG019</a> é exibida
 </pre>
 
-## Cenário 6: Excluir um álbum
+## Cenário 7: O usuário desiste de excluir um álbum
 
 <pre>
 <b>Dado     </b>que estou em meus álbuns (<a href="../wiki/FUNC004">FUNC004</a>)
 <b>Quando   </b>pressiono a opção excluir em um dos cartões
 <b>E        </b>uma janela de confirmação de operação é exibida (<a href="../wiki/TL004">Item 5, TL004</a>)
-<b>E        </b>pressiono Sim
+<b>E        </b>pressiono Não
 <b>Então    </b>volto para a tela principal da <a href="../wiki/FUNC004">FUNC004</a>
-<b>E        </b>a mensagem de sucesso <a href="../wiki/Mensagens-da-Aplicação">MSG019</a> é exibida
+<b>E        </b>o álbum selecionado não foi excluído
 </pre>
+
 [<< Página Inicial](../wiki)
