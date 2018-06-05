@@ -30,6 +30,14 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG003</a> é exibida
 </pre>
 
+## Cenário 2: O usuário não informou dados nos campos obrigatórios do formulário para criar um novo álbum
+
+<pre>
+<b>Dado     </b>que desejo criar um novo álbum
+<b>Quando   </b>deixo vazio os campos obrigatórios do formulário (ou insiro apenas espaços em branco nos respectivos campos)
+<b>E        </b>pressiono a opção adicionar
+<b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG003</a> é exibida
+</pre>
 ## Cenário 3: Modificar um álbum
 
 <pre>
