@@ -16,6 +16,7 @@
 | **MSG014** | Senha Atual inválida! |
 | **MSG015** | O campo <nome_do_campo> está preenchido de forma incorreta: (detalhamento). |
 | **MSG016** | Um novo álbum foi adicionado com sucesso! |
-| **MSG017** | Usuário excluído com sucesso |
+| **MSG017** | Usuário excluído com sucesso! |
+| **MSG018** | Álbum <nome_do_album> alterado com sucesso! |
 
 [<< Página Inicial](../wiki)
