@@ -18,5 +18,6 @@
 | **MSG016** | Um novo álbum foi adicionado com sucesso! |
 | **MSG017** | Usuário excluído com sucesso! |
 | **MSG018** | Álbum <nome_do_album> alterado com sucesso! |
+| **MSG019** | Álbum <nome_do_album> excluído com sucesso! |
 
 [<< Página Inicial](../wiki)
