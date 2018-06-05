@@ -30,15 +30,16 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG003</a> é exibida
 </pre>
 
-## Cenário 2: O usuário não informou dados nos campos obrigatórios do formulário para criar um novo álbum
+## Cenário 3: O usuário informou dados inválidos nos campos do formulário para criar um novo álbum
 
 <pre>
 <b>Dado     </b>que desejo criar um novo álbum
-<b>Quando   </b>deixo vazio os campos obrigatórios do formulário (ou insiro apenas espaços em branco nos respectivos campos)
+<b>Quando   </b>onde possível, informo dados inválidos nos campos do formulário (<a href="../wiki/RN003">RN003</a>)
 <b>E        </b>pressiono a opção adicionar
-<b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG003</a> é exibida
+<b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG015</a> é exibida
 </pre>
-## Cenário 3: Modificar um álbum
+
+## Cenário 4: Modificar um álbum
 
 <pre>
 <b>Dado     </b>que estou em meus álbuns (<a href="../wiki/FUNC004">FUNC004</a>)
@@ -51,7 +52,7 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>E        </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG003</a> é exibida
 </pre>
 
-## Cenário 4: O usuário não informou dados nos campos obrigatórios do formulário ao modificar um álbum
+## Cenário 5: O usuário não informou dados nos campos obrigatórios do formulário ao modificar um álbum
 
 <pre>
 <b>Dado     </b>que estou em meus álbuns (<a href="../wiki/FUNC004">FUNC004</a>)
@@ -62,7 +63,18 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG003</a> é exibida
 </pre>
 
-## Cenário 5: Visualizar as fotos de um álbum
+## Cenário 6: O usuário informou dados inválidos nos campos do formulário ao modificar um álbum
+
+<pre>
+<b>Dado     </b>que estou em meus álbuns (<a href="../wiki/FUNC004">FUNC004</a>)
+<b>Quando   </b>pressiono a opção editar em um dos cartões
+<b>E        </b>uma janela com um formulário para modificar o álbum selecionado é exibida (<a href="../wiki/TL004">Item 4, TL004</a>)
+<b>E        </b>onde possível, informo dados inválidos nos campos do formulário (<a href="../wiki/RN003">RN003</a>)
+<b>E        </b>pressiono a opção editar
+<b>Então    </b>a mensagem de erro <a href="../wiki/Mensagens-da-Aplicação">MSG015</a> é exibida
+</pre>
+
+## Cenário 7: Visualizar as fotos de um álbum
 
 <pre>
 <b>Dado     </b>que estou em meus álbuns (<a href="../wiki/FUNC004">FUNC004</a>)
@@ -70,7 +82,7 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>Então    </b>sou redirecionado para <a href="../wiki/FUNC005">FUNC005</a>
 </pre>
 
-## Cenário 6: Excluir um álbum
+## Cenário 8: Excluir um álbum
 
 <pre>
 <b>Dado     </b>que estou em meus álbuns (<a href="../wiki/FUNC004">FUNC004</a>)
@@ -81,7 +93,7 @@ Nesta seção serão detalhados os comportamentos, em forma de cenários elencad
 <b>E        </b>a mensagem de sucesso <a href="../wiki/Mensagens-da-Aplicação">MSG019</a> é exibida
 </pre>
 
-## Cenário 7: O usuário desiste de excluir um álbum
+## Cenário 9: O usuário desiste de excluir um álbum
 
 <pre>
 <b>Dado     </b>que estou em meus álbuns (<a href="../wiki/FUNC004">FUNC004</a>)
