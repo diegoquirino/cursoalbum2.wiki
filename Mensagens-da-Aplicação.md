@@ -19,5 +19,7 @@
 | **MSG017** | Usuário excluído com sucesso! |
 | **MSG018** | Álbum <nome_do_album> alterado com sucesso! |
 | **MSG019** | Álbum <nome_do_album> excluído com sucesso! |
+| **MSG020** | Uma nova foto foi adicionada com sucesso! |
+| **MSG021** | Foto <nome_da_foto> excluída com sucesso! |
 
 [<< Página Inicial](../wiki)
